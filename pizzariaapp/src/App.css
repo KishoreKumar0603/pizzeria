@@ -1,0 +1,11 @@
+.cart {
+  box-shadow: 4px 5px 3px #4e4e4e !important;
+}
+
+.cart-shadow {
+  box-shadow: 0px 0px 2px 1px #666666;
+}
+
+button:hover {
+ cursor: pointer;
+}
